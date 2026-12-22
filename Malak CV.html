@@ -1,0 +1,264 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Malak Assi | Personal Portfolio</title>
+
+    <!-- Connect HTML with CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+    <header class="site-header" id="home">
+
+        <div class="hero-content">
+            <h1>Malak Assi</h1>
+            <p class="tagline">Future Software Engineer &amp; Web Developer</p>
+            <p class="hero-badge">Dream &bull; Code &bull; Build</p>
+        </div>
+    </header>
+
+    <!-- ================= NAVIGATION ================= -->
+    <nav class="main-menu" aria-label="Main navigation">
+
+        <a href="#about">About Me</a>
+        <a href="#interests">Interests</a>
+        <a href="#education">Education</a>
+        <a href="#activities">Academic Activities</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact Me</a>
+
+    </nav>
+
+    <main class="page-container">
+
+        <!-- ================= ABOUT ME ================= -->
+        <section class="section-card about-section" id="about">
+
+            <div class="about-text">
+                <h2>About Me</h2>
+
+                <p>
+                    I am Malak Assi, a Computer Science undergraduate
+                    (CAP) student specializing in Software Engineering
+                    at An-Najah National University.
+                </p>
+
+                <p>
+                    I created this page to facilitate my learning and
+                    document everything I learn in the Web 1 course.
+                    My goal is to complete the course having mastered
+                    HTML, CSS, and JavaScript.
+                </p>
+            </div>
+
+            <div class="about-image">
+                <img src="profile1.jpg"
+                     alt="Profile portrait of Malak Assi">
+            </div>
+
+        </section>
+
+        <!-- ================= INTERESTS ================= -->
+        <section class="section-card" id="interests">
+
+            <h2>Interests</h2>
+
+            <div class="interests-grid">
+
+                <div class="interest-column">
+                    <div class="interest-icon">&#10022;</div>
+
+                    <div>
+                        <h3>Professional &amp; Academic Interests</h3>
+
+                        <ul>
+                            <li>Programming languages: Python, C++, HTML.</li>
+                            <li>Academic research.</li>
+                            <li>Web development and software engineering.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="interest-column">
+                    <div class="interest-icon">&#9829;</div>
+
+                    <div>
+                        <h3>Personal Interests</h3>
+
+                        <ul>
+                            <li>
+                                Learning languages: English, Spanish,
+                                Turkish, and a little Korean.
+                            </li>
+                            <li>Sports such as football and swimming.</li>
+                            <li>
+                                Fashion and clothing of different styles.
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ================= EDUCATION ================= -->
+        <section class="section-card" id="education">
+
+            <h2>Education</h2>
+
+            <div class="table-wrapper">
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Degree</th>
+                            <th>Program</th>
+                            <th>University</th>
+                            <th>Department</th>
+                            <th>Country</th>
+                            <th>Period</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>Bachelor (In Progress)</td>
+                            <td>Computer Science Apprenticeship Program</td>
+                            <td>An-Najah National University</td>
+                            <td>Department of IT</td>
+                            <td>Palestine</td>
+                            <td>2025 – Present</td>
+                        </tr>
+
+                        <tr>
+                            <td>High School Diploma</td>
+                            <td>Scientific Section (GPA: 95.6)</td>
+                            <td>Al-A'ishiyya Secondary School for Girls</td>
+                            <td>General</td>
+                            <td>Palestine</td>
+                            <td>2025</td>
+                        </tr>
+                    </tbody>
+
+                </table>
+            </div>
+
+        </section>
+
+        <!-- ================= ACTIVITIES & PROJECTS ================= -->
+        <div class="two-column-layout">
+
+            <section class="section-card" id="activities">
+
+                <h2>Academic Activities</h2>
+
+                <ol class="activity-list">
+                    <li>Participated in university lab sessions.</li>
+                    <li>Collaborated with peers on group projects.</li>
+                    <li>
+                        Completed university coursework for the first
+                        year successfully.
+                    </li>
+                    <li>
+                        Engaged in self-study of advanced programming
+                        concepts.
+                    </li>
+                </ol>
+
+            </section>
+
+            <section class="section-card" id="projects">
+
+                <h2>Projects &amp; Technical Experience</h2>
+
+                <article class="project-card">
+
+                    <div class="project-icon">&#128187;</div>
+
+                    <div class="project-content">
+                        <h3>Personal Resume Website</h3>
+
+                        <p>
+                            A personal website developed as part of
+                            the Web 1 course using HTML and CSS.
+                        </p>
+
+                        <div class="tag-list project-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                        </div>
+                    </div>
+
+                </article>
+
+                <p class="future-note">
+                    More projects coming soon!
+                </p>
+
+            </section>
+
+        </div>
+
+        <!-- ================= CONTACT ================= -->
+        <section class="section-card contact-section" id="contact">
+
+            <div class="contact-intro">
+                <h2>Contact Me</h2>
+
+                <p>
+                    Have a question or want to get in touch?
+                    Feel free to send me a message.
+                </p>
+            </div>
+
+            <form class="contact-form" action="#" method="post">
+
+                <div class="form-group">
+                    <label for="title-input">Title</label>
+
+                    <input type="text"
+                           id="title-input"
+                           name="title"
+                           placeholder="Enter your message title"
+                           required>
+                </div>
+
+                <div class="form-group">
+                    <label for="message-textarea">Message</label>
+
+                    <textarea id="message-textarea"
+                              name="message"
+                              rows="5"
+                              placeholder="Write your message here..."
+                              required></textarea>
+                </div>
+
+                <div class="form-buttons">
+                    <button type="submit">Submit</button>
+                    <button type="reset" class="reset-button">Reset</button>
+                </div>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="site-footer">
+
+        <p>&copy; 2026 Malak Assi. All rights reserved.</p>
+
+        <a href="#home" class="back-to-top">Back to top &uarr;</a>
+
+    </footer>
+
+</body>
+</html>
